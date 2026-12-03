@@ -1,0 +1,5 @@
+model,recall,precision,f1,roc_auc,pr_auc,TP,FP,FN,TN,seconds
+Baseline (always no),0.0,0.0,0.0,0.5,0.153,0,0,5265,29157,0
+"kNN (k=301, uniform), threshold 0.25",0.552,0.382,0.452,0.801,0.403,2906,4693,2359,24464,0
+"Gaussian NB (all features), threshold 0.2",0.698,0.304,0.423,0.768,0.342,3677,8435,1588,20722,0
+"Bernoulli NB (binary features), threshold 0.2",0.632,0.306,0.412,0.758,0.342,3330,7568,1935,21589,0

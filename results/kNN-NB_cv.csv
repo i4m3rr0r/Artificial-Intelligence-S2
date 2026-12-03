@@ -1,0 +1,4 @@
+model,cv_roc_auc_mean,cv_roc_auc_sd
+"kNN (k=301, uniform)",0.798,0.005
+Gaussian NB (all features),0.766,0.005
+Bernoulli NB (binary features),0.759,0.003
