@@ -1,0 +1,8 @@
+model,recall,precision,f1,roc_auc,pr_auc,TP,FP,FN,TN,seconds
+Weighted Logistic Regression (Threshold=0.2),0.972,0.21,0.345,0.813,0.419,5114,19286,150,9871,0
+Weighted Logistic Regression (Threshold=0.3),0.927,0.246,0.389,0.813,0.419,4879,14970,385,14187,0
+Weighted Logistic Regression (Threshold=0.4),0.858,0.282,0.425,0.813,0.419,4519,11479,745,17678,0
+Weighted Logistic Regression (Threshold=0.5),0.764,0.321,0.453,0.813,0.419,4023,8492,1241,20665,0
+Weighted Logistic Regression (Threshold=0.6),0.64,0.367,0.466,0.813,0.419,3370,5823,1894,23334,0
+Weighted Logistic Regression (Threshold=0.7),0.482,0.421,0.449,0.813,0.419,2539,3496,2725,25661,0
+Weighted Logistic Regression (Threshold=0.8),0.29,0.498,0.366,0.813,0.419,1527,1542,3737,27615,0

@@ -1,0 +1,6 @@
+model,recall,precision,f1,roc_auc,pr_auc,TP,FP,FN,TN,seconds
+Weighted Logistic Regression (C=0.01),0.763,0.321,0.452,0.813,0.419,4018,8492,1246,20665,0.3
+Weighted Logistic Regression (C=0.1),0.764,0.321,0.453,0.813,0.419,4023,8493,1241,20664,0.3
+Weighted Logistic Regression (C=1),0.764,0.321,0.453,0.813,0.419,4023,8492,1241,20665,0.2
+Weighted Logistic Regression (C=10),0.764,0.321,0.453,0.813,0.419,4023,8493,1241,20664,0.2
+Weighted Logistic Regression (C=100),0.764,0.321,0.453,0.813,0.419,4023,8493,1241,20664,0.2
